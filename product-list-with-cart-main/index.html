@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  
+  <title>Frontend Mentor | Product list with cart</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+
+  <main class="page">
+    <section class="products">
+      <h1 class="products-title">Desserts</h1>
+
+      <div class="products__list" id="products-list">
+      </div>
+
+    </section>
+
+    <aside class="cart">
+      <h2 class="cart-title">Your Cart</h2>
+
+      <div class="cart__content" id="cart-content">
+        <p class="cart__empty">
+          Your added items will appear here
+        </p>
+      </div>
+
+    </aside>
+
+  </main>
+  
+    <div class="attribution">
+    Challenge by
+    <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by Rodrigo da Costa Silva.
+  </div>
+
+  <!-- Modal de confirmação do pedido -->
+  <div class="modal modal--hidden" id="order-modal">
+    <div class="modal__backdrop"></div>
+
+    <div class="modal__content">
+      <h2 class="modal__title">Order Confirmed</h2>
+      <p class="modal__subtitle">We hope you enjoy your desserts!</p>
+
+      <div class="modal__body" id="order-modal-body">
+        <!-- Itens do pedido vão aqui via JS -->
+      </div>
+
+      <div class="modal__total">
+        <span>Total</span>
+        <strong id="order-modal-total">$0.00</strong>
+      </div>
+
+      <button class="modal__button" id="start-new-order">
+        Start New Order
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
